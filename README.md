@@ -18,8 +18,6 @@ Welcome to my cyber security portfolio. Within this repository you'll find | Log
 
 [Network Security Logs Analysis]( https://github.com/kieran1234n/Network-Security-Log)
 
-[System logs Analysis]( https://github.com/kieran1234n/System-log-analysis-with-Infected-users)
-
 ## Other
 
 [Malware Analysis Lab]( https://github.com/kieran1234n/Malware-Analysis-Lab.git)
